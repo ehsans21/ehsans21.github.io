@@ -1,8 +1,27 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.ehsans21.olivepress",
-    "sha256_cert_fingerprints": ["04:33:15:E9:74:F4:EC:A3:BE:4D:2B:25:3E:E6:05:94:9F:80:DE:00:F4:FC:9C:E2:D4:40:C0:95:94:0A:7E:21", "BA:FB:EF:9F:5E:47:3B:77:A5:59:2A:C9:60:FD:0E:63:6C:5E:4C:D1:07:A7:D1:15:93:0D:49:DC:88:6A:3F:B4"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ehsans21.olivepress",
+      "sha256_cert_fingerprints": [
+        "04:33:15:E9:74:F4:EC:A3:BE:4D:2B:25:3E:E6:05:94:9F:80:DE:00:F4:FC:9C:E2:D4:40:C0:95:94:0A:7E:21",
+        "BA:FB:EF:9F:5E:47:3B:77:A5:59:2A:C9:60:FD:0E:63:6C:5E:4C:D1:07:A7:D1:15:93:0D:49:DC:88:6A:3F:B4"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ehsans21.puzzleplay",
+      "sha256_cert_fingerprints": [
+        "CD:67:E7:32:6C:A7:A5:EB:30:86:D8:76:71:5C:69:BC:BB:BD:61:00:02:2C:36:3C:95:81:AA:D6:49:9B:36:73"
+      ]
+    }
   }
-}]
+]
