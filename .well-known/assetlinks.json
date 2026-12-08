@@ -20,7 +20,10 @@
       "namespace": "android_app",
       "package_name": "io.github.ehsans21.puzzleplay",
       "sha256_cert_fingerprints": [
-        "CD:67:E7:32:6C:A7:A5:EB:30:86:D8:76:71:5C:69:BC:BB:BD:61:00:02:2C:36:3C:95:81:AA:D6:49:9B:36:73"
+        "CD:67:E7:32:6C:A7:A5:EB:30:86:D8:76:71:5C:69:BC:BB:BD:61:00:02:2C:36:3C:95:81:AA:D6:49:9B:36:73",
+        "FD:7B:78:92:15:CC:9D:67:3E:08:26:9A:12:E9:48:DA:D0:5B:C6:BD:AD:EC:0E:FE:6A:62:00:10:07:60:E9:FB",
+        "E5:3F:90:7B:EE:DE:66:6D:48:E1:DD:AA:D4:D5:A1:3D:48:B4:98:FE:2E:B2:D9:A4:91:BB:86:56:EA:56:03:59",
+        "CD:D5:AF:B7:0B:24:DA:A7:70:81:E6:D0:1A:B6:09:DF:AF:05:20:97:D3:F9:CD:B6:19:00:13:65:86:DD:3F:FF"
       ]
     }
   }
